@@ -1,0 +1,726 @@
+[
+  {
+    "id": "interiores",
+    "label": "🏡 Design de Interiores / Ambientes Inteligentes",
+    "skill": "criativo-visual",
+    "keywords": [
+      "design de interiores",
+      "ambientes inteligentes"
+    ],
+    "objective": "Transformar medidas e preferências em um ambiente com identidade, iluminação e prioridades de investimento",
+    "inputs": "medidas, circulação, fotos, estilo, orçamento",
+    "output": "memorial de materiais, layout conceitual e fases de investimento",
+    "constraints": "Não presumir medidas; exigir conferência presencial antes da execução",
+    "titulo": "Design de Interiores / Ambientes Inteligentes",
+    "contexto": "Público-alvo: profissionais e clientes de Design de Interiores.\nObjetivo: Transformar medidas e preferências em um ambiente com identidade, iluminação e prioridades de investimento.\nDados a confirmar: medidas, circulação, fotos, estilo, orçamento.\nFormato: memorial de materiais, layout conceitual e fases de investimento.\nRestrições: Não presumir medidas; exigir conferência presencial antes da execução.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "construcao",
+    "label": "🏗️ Construção Civil / Obra sob Controle",
+    "skill": "estrategia-negocios",
+    "keywords": [
+      "construção civil",
+      "cronograma de obra"
+    ],
+    "objective": "Conectar etapas, materiais, equipes e custos antecipando conflitos entre serviços",
+    "inputs": "escopo, área, prazo, equipes, orçamento",
+    "output": "cronograma com dependências, caminho crítico e matriz de riscos",
+    "constraints": "Não aprovar cálculo estrutural sem responsável técnico",
+    "titulo": "Construção Civil / Obra sob Controle",
+    "contexto": "Público-alvo: profissionais e clientes de Construção Civil.\nObjetivo: Conectar etapas, materiais, equipes e custos antecipando conflitos entre serviços.\nDados a confirmar: escopo, área, prazo, equipes, orçamento.\nFormato: cronograma com dependências, caminho crítico e matriz de riscos.\nRestrições: Não aprovar cálculo estrutural sem responsável técnico.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "imobiliario",
+    "label": "🏘️ Mercado Imobiliário / Imóveis com História",
+    "skill": "copy-conteudo-seo",
+    "keywords": [
+      "imobiliário",
+      "imobiliaria",
+      "imóvel",
+      "imoveis",
+      "mercado imobiliário"
+    ],
+    "objective": "Traduzir características verificadas do imóvel em experiências para diferentes compradores",
+    "inputs": "localização, planta, conservação, preço, perfil comprador",
+    "output": "anúncio, roteiro de visita e respostas a objeções",
+    "constraints": "Não inventar valorização, documentação ou atributos do bairro",
+    "titulo": "Mercado Imobiliário / Imóveis com História",
+    "contexto": "Público-alvo: profissionais e clientes de Mercado Imobiliário.\nObjetivo: Traduzir características verificadas do imóvel em experiências para diferentes compradores.\nDados a confirmar: localização, planta, conservação, preço, perfil comprador.\nFormato: anúncio, roteiro de visita e respostas a objeções.\nRestrições: Não inventar valorização, documentação ou atributos do bairro.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "gastronomia",
+    "label": "🍽️ Gastronomia / Cardápio que Vende",
+    "skill": "copy-conteudo-seo",
+    "keywords": [
+      "gastronomia",
+      "cardápio",
+      "restaurante"
+    ],
+    "objective": "Valorizar pratos rentáveis com descrições sensoriais e combinações coerentes",
+    "inputs": "ficha técnica, custo, preço, alergênicos, tempo de preparo",
+    "output": "cardápio comentado e matriz de margem e popularidade",
+    "constraints": "Não ocultar alergênicos nem estimar margem sem custos",
+    "titulo": "Gastronomia / Cardápio que Vende",
+    "contexto": "Público-alvo: profissionais e clientes de Gastronomia.\nObjetivo: Valorizar pratos rentáveis com descrições sensoriais e combinações coerentes.\nDados a confirmar: ficha técnica, custo, preço, alergênicos, tempo de preparo.\nFormato: cardápio comentado e matriz de margem e popularidade.\nRestrições: Não ocultar alergênicos nem estimar margem sem custos.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "moda",
+    "label": "🛍️ Moda / Coleção com Identidade",
+    "skill": "criativo-visual",
+    "keywords": [
+      "moda",
+      "coleção de roupas"
+    ],
+    "objective": "Criar uma coleção inspirada em comportamento cultural",
+    "inputs": "estação, público, tecidos, grade, capacidade produtiva",
+    "output": "conceito, paleta, mix de peças e narrativa de lançamento",
+    "constraints": "Não copiar estampas ou identidade de marcas",
+    "titulo": "Moda / Coleção com Identidade",
+    "contexto": "Público-alvo: profissionais e clientes de Moda.\nObjetivo: Criar uma coleção inspirada em comportamento cultural.\nDados a confirmar: estação, público, tecidos, grade, capacidade produtiva.\nFormato: conceito, paleta, mix de peças e narrativa de lançamento.\nRestrições: Não copiar estampas ou identidade de marcas.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "beleza",
+    "label": "💄 Beleza / Experiência de Transformação",
+    "skill": "estrategia-negocios",
+    "keywords": [
+      "salão de beleza",
+      "cabeleireiro",
+      "beleza"
+    ],
+    "objective": "Conectar preferências, serviços complementares e relacionamento após a visita",
+    "inputs": "perfil cliente, serviços, duração, contraindicações, agenda",
+    "output": "jornada de atendimento e plano de retorno consentido",
+    "constraints": "Não prometer resultado garantido; exigir revisão profissional e não inventar diagnósticos",
+    "titulo": "Beleza / Experiência de Transformação",
+    "contexto": "Público-alvo: profissionais e clientes de Beleza.\nObjetivo: Conectar preferências, serviços complementares e relacionamento após a visita.\nDados a confirmar: perfil cliente, serviços, duração, contraindicações, agenda.\nFormato: jornada de atendimento e plano de retorno consentido.\nRestrições: Não prometer resultado garantido; exigir revisão profissional e não inventar diagnósticos.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "odontologia",
+    "label": "🦷 Odontologia / Comunicação que Acolhe",
+    "skill": "educacao-didatica",
+    "keywords": [
+      "odontologia",
+      "odontológico",
+      "odontologica"
+    ],
+    "objective": "Explicar procedimentos e preparar perguntas para avaliação clínica",
+    "inputs": "procedimento, dúvidas, público, orientação da equipe",
+    "output": "guia educativo e roteiro de acolhimento",
+    "constraints": "Exigir revisão por profissional habilitado; não oferecer diagnóstico nem inventar dados clínicos",
+    "titulo": "Odontologia / Comunicação que Acolhe",
+    "contexto": "Público-alvo: profissionais e clientes de Odontologia.\nObjetivo: Explicar procedimentos e preparar perguntas para avaliação clínica.\nDados a confirmar: procedimento, dúvidas, público, orientação da equipe.\nFormato: guia educativo e roteiro de acolhimento.\nRestrições: Exigir revisão por profissional habilitado; não oferecer diagnóstico nem inventar dados clínicos.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "pet",
+    "label": "🐾 Serviços Pet / Rotina de Cuidado",
+    "skill": "estrategia-negocios",
+    "keywords": [
+      "pet",
+      "banho e tosa",
+      "tutores",
+      "serviços pet"
+    ],
+    "objective": "Organizar necessidades do animal, acompanhamento e comunicação com tutores",
+    "inputs": "espécie, porte, comportamento, rotina, restrições",
+    "output": "ficha de atendimento, lembretes e protocolo de intercorrência",
+    "constraints": "Exigir revisão por profissional habilitado; não inventar diagnósticos veterinários",
+    "titulo": "Serviços Pet / Rotina de Cuidado",
+    "contexto": "Público-alvo: profissionais e clientes de Serviços Pet.\nObjetivo: Organizar necessidades do animal, acompanhamento e comunicação com tutores.\nDados a confirmar: espécie, porte, comportamento, rotina, restrições.\nFormato: ficha de atendimento, lembretes e protocolo de intercorrência.\nRestrições: Exigir revisão por profissional habilitado; não inventar diagnósticos veterinários.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "agro",
+    "label": "🌾 Agronegócio / Gestão da Propriedade",
+    "skill": "dados-analise",
+    "keywords": [
+      "agronegócio",
+      "propriedade rural"
+    ],
+    "objective": "Organizar a propriedade rural com calendário, recursos e indicadores",
+    "inputs": "cultura, área, clima, safra, recursos, histórico",
+    "output": "calendário operacional e painel de indicadores",
+    "constraints": "Não prescrever defensivos sem avaliação técnica local",
+    "titulo": "Agronegócio / Gestão da Propriedade",
+    "contexto": "Público-alvo: profissionais e clientes de Agronegócio.\nObjetivo: Organizar a propriedade rural com calendário, recursos e indicadores.\nDados a confirmar: cultura, área, clima, safra, recursos, histórico.\nFormato: calendário operacional e painel de indicadores.\nRestrições: Não prescrever defensivos sem avaliação técnica local.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "circular",
+    "label": "♻️ Economia Circular / Resíduos com Valor",
+    "skill": "estrategia-negocios",
+    "keywords": [
+      "economia circular",
+      "resíduos"
+    ],
+    "objective": "Transformar resíduos de um setor em insumos rastreáveis para outro",
+    "inputs": "resíduo, volume, contaminação, logística, compradores",
+    "output": "mapa de cadeia, experimento de viabilidade e custos",
+    "constraints": "Não tratar resíduo perigoso como reciclável comum",
+    "titulo": "Economia Circular / Resíduos com Valor",
+    "contexto": "Público-alvo: profissionais e clientes de Economia Circular.\nObjetivo: Transformar resíduos de um setor em insumos rastreáveis para outro.\nDados a confirmar: resíduo, volume, contaminação, logística, compradores.\nFormato: mapa de cadeia, experimento de viabilidade e custos.\nRestrições: Não tratar resíduo perigoso como reciclável comum.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "solar",
+    "label": "☀️ Energia Solar / Proposta Consultiva",
+    "skill": "dados-analise",
+    "keywords": [
+      "energia solar",
+      "fotovoltaico"
+    ],
+    "objective": "Criar proposta com cenários transparentes de consumo e instalação",
+    "inputs": "faturas, tarifa, telhado, sombreamento, localização",
+    "output": "cenários de geração, investimento e premissas de retorno",
+    "constraints": "Não garantir economia ou retorno; exigir dimensionamento técnico",
+    "titulo": "Energia Solar / Proposta Consultiva",
+    "contexto": "Público-alvo: profissionais e clientes de Energia Solar.\nObjetivo: Criar proposta com cenários transparentes de consumo e instalação.\nDados a confirmar: faturas, tarifa, telhado, sombreamento, localização.\nFormato: cenários de geração, investimento e premissas de retorno.\nRestrições: Não garantir economia ou retorno; exigir dimensionamento técnico.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "automotivo",
+    "label": "🚗 Serviços Automotivos / Oficina Transparente",
+    "skill": "estrategia-negocios",
+    "keywords": [
+      "oficina",
+      "automotivo",
+      "automotiva",
+      "serviços automotivos"
+    ],
+    "objective": "Registrar sintomas, evidências e autorização de reparos",
+    "inputs": "veículo, sintomas, histórico, testes realizados",
+    "output": "ordem de serviço e árvore de diagnóstico verificável",
+    "constraints": "Não recomendar modificação de segurança ou reparo sem inspeção",
+    "titulo": "Serviços Automotivos / Oficina Transparente",
+    "contexto": "Público-alvo: profissionais e clientes de Serviços Automotivos.\nObjetivo: Registrar sintomas, evidências e autorização de reparos.\nDados a confirmar: veículo, sintomas, histórico, testes realizados.\nFormato: ordem de serviço e árvore de diagnóstico verificável.\nRestrições: Não recomendar modificação de segurança ou reparo sem inspeção.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "logistica",
+    "label": "🚚 Logística / Entregas sem Surpresas",
+    "skill": "dados-analise",
+    "keywords": [
+      "logística",
+      "entregas",
+      "roteirização"
+    ],
+    "objective": "Considerar capacidade, janelas de atendimento e custo por região",
+    "inputs": "origem, destinos, capacidade, janelas, distância máxima",
+    "output": "matriz de cobertura e plano de contingência",
+    "constraints": "Não inventar distância; fora de área exige revisão de valores e prestação de serviço",
+    "titulo": "Logística / Entregas sem Surpresas",
+    "contexto": "Público-alvo: profissionais e clientes de Logística.\nObjetivo: Considerar capacidade, janelas de atendimento e custo por região.\nDados a confirmar: origem, destinos, capacidade, janelas, distância máxima.\nFormato: matriz de cobertura e plano de contingência.\nRestrições: Não inventar distância; fora de área exige revisão de valores e prestação de serviço.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "turismo",
+    "label": "✈️ Turismo / Viagens com Personalidade",
+    "skill": "estrategia-negocios",
+    "keywords": [
+      "turismo",
+      "viagem",
+      "viajante"
+    ],
+    "objective": "Criar experiência de viagem adaptada ao ritmo e interesses",
+    "inputs": "destino, datas, orçamento, mobilidade, interesses",
+    "output": "roteiro diário com plano de chuva e reservas a confirmar",
+    "constraints": "Não afirmar preços ou disponibilidade sem confirmação",
+    "titulo": "Turismo / Viagens com Personalidade",
+    "contexto": "Público-alvo: profissionais e clientes de Turismo.\nObjetivo: Criar experiência de viagem adaptada ao ritmo e interesses.\nDados a confirmar: destino, datas, orçamento, mobilidade, interesses.\nFormato: roteiro diário com plano de chuva e reservas a confirmar.\nRestrições: Não afirmar preços ou disponibilidade sem confirmação.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "hotelaria",
+    "label": "🏨 Hotelaria / Hospitalidade Memorável",
+    "skill": "estrategia-negocios",
+    "keywords": [
+      "hotelaria",
+      "hóspede",
+      "pousada"
+    ],
+    "objective": "Personalizar a experiência da reserva ao retorno para casa",
+    "inputs": "perfil hóspede, categoria, equipe, horários, preferências",
+    "output": "jornada com recuperação de falhas e métricas de satisfação",
+    "constraints": "Não compartilhar preferências pessoais sem autorização",
+    "titulo": "Hotelaria / Hospitalidade Memorável",
+    "contexto": "Público-alvo: profissionais e clientes de Hotelaria.\nObjetivo: Personalizar a experiência da reserva ao retorno para casa.\nDados a confirmar: perfil hóspede, categoria, equipe, horários, preferências.\nFormato: jornada com recuperação de falhas e métricas de satisfação.\nRestrições: Não compartilhar preferências pessoais sem autorização.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "eventos",
+    "label": "🎉 Eventos / Experiências Imersivas",
+    "skill": "criativo-visual",
+    "keywords": [
+      "evento",
+      "experiência imersiva",
+      "eventos"
+    ],
+    "objective": "Integrar ambientação, programação e participação em conceito central",
+    "inputs": "público, local, capacidade, duração, orçamento",
+    "output": "conceito criativo, roteiro minuto a minuto e contingências",
+    "constraints": "Não ultrapassar lotação; prever acessibilidade e evacuação",
+    "titulo": "Eventos / Experiências Imersivas",
+    "contexto": "Público-alvo: profissionais e clientes de Eventos.\nObjetivo: Integrar ambientação, programação e participação em conceito central.\nDados a confirmar: público, local, capacidade, duração, orçamento.\nFormato: conceito criativo, roteiro minuto a minuto e contingências.\nRestrições: Não ultrapassar lotação; prever acessibilidade e evacuação.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "casamentos",
+    "label": "💍 Casamentos / Celebrações Autorais",
+    "skill": "criativo-visual",
+    "keywords": [
+      "casamento",
+      "noivos",
+      "casamentos"
+    ],
+    "objective": "Traduzir a história do casal em elementos simbólicos",
+    "inputs": "história, convidados, local, prioridades, orçamento",
+    "output": "moodboard descrito, cerimônia e distribuição de orçamento",
+    "constraints": "Não presumir religião, gênero ou tradições do casal",
+    "titulo": "Casamentos / Celebrações Autorais",
+    "contexto": "Público-alvo: profissionais e clientes de Casamentos.\nObjetivo: Traduzir a história do casal em elementos simbólicos.\nDados a confirmar: história, convidados, local, prioridades, orçamento.\nFormato: moodboard descrito, cerimônia e distribuição de orçamento.\nRestrições: Não presumir religião, gênero ou tradições do casal.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "fotografia",
+    "label": "📸 Fotografia / Ensaios com Narrativa",
+    "skill": "criativo-visual",
+    "keywords": [
+      "fotografia",
+      "ensaio fotográfico"
+    ],
+    "objective": "Contar uma história por luz, locação e sequência visual",
+    "inputs": "personalidade, objetivo, locação, equipamento, prazo",
+    "output": "shot list com enquadramento, luz e plano alternativo",
+    "constraints": "Não usar imagem sem consentimento; não prometer luz natural específica",
+    "titulo": "Fotografia / Ensaios com Narrativa",
+    "contexto": "Público-alvo: profissionais e clientes de Fotografia.\nObjetivo: Contar uma história por luz, locação e sequência visual.\nDados a confirmar: personalidade, objetivo, locação, equipamento, prazo.\nFormato: shot list com enquadramento, luz e plano alternativo.\nRestrições: Não usar imagem sem consentimento; não prometer luz natural específica.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "audiovisual",
+    "label": "🎬 Audiovisual / Roteiros Cinematográficos",
+    "skill": "criativo-visual",
+    "keywords": [
+      "audiovisual",
+      "cinematográfico",
+      "curta-metragem"
+    ],
+    "objective": "Converter uma ideia em progressão emocional e linguagem visual",
+    "inputs": "premissa, duração, elenco, locações, orçamento",
+    "output": "roteiro técnico com planos, movimentos e desenho de som",
+    "constraints": "Não propor produção incompatível com os recursos",
+    "titulo": "Audiovisual / Roteiros Cinematográficos",
+    "contexto": "Público-alvo: profissionais e clientes de Audiovisual.\nObjetivo: Converter uma ideia em progressão emocional e linguagem visual.\nDados a confirmar: premissa, duração, elenco, locações, orçamento.\nFormato: roteiro técnico com planos, movimentos e desenho de som.\nRestrições: Não propor produção incompatível com os recursos.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "musica",
+    "label": "🎵 Música / Artista com Universo Próprio",
+    "skill": "criativo-visual",
+    "keywords": [
+      "música",
+      "artista musical",
+      "lançamento musical"
+    ],
+    "objective": "Conectar identidade artística, visual e experiência de fãs",
+    "inputs": "gênero, repertório, referências, calendário, canais",
+    "output": "universo visual e campanha de lançamento",
+    "constraints": "Não plagiar letras ou inventar números de audiência",
+    "titulo": "Música / Artista com Universo Próprio",
+    "contexto": "Público-alvo: profissionais e clientes de Música.\nObjetivo: Conectar identidade artística, visual e experiência de fãs.\nDados a confirmar: gênero, repertório, referências, calendário, canais.\nFormato: universo visual e campanha de lançamento.\nRestrições: Não plagiar letras ou inventar números de audiência.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "games",
+    "label": "🎮 Games / Mundos que Prendem a Atenção",
+    "skill": "codigo-arquitetura",
+    "keywords": [
+      "game",
+      "jogo digital",
+      "gameplay",
+      "games"
+    ],
+    "objective": "Definir mecânica central e protótipo para testar diversão",
+    "inputs": "plataforma, público, equipe, engine, escopo",
+    "output": "game design enxuto e plano de protótipo jogável",
+    "constraints": "Não usar monetização predatória; limitar escopo inicial",
+    "titulo": "Games / Mundos que Prendem a Atenção",
+    "contexto": "Público-alvo: profissionais e clientes de Games.\nObjetivo: Definir mecânica central e protótipo para testar diversão.\nDados a confirmar: plataforma, público, equipe, engine, escopo.\nFormato: game design enxuto e plano de protótipo jogável.\nRestrições: Não usar monetização predatória; limitar escopo inicial.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "editorial",
+    "label": "📚 Mercado Editorial / Livros com Voz",
+    "skill": "copy-conteudo-seo",
+    "keywords": [
+      "editorial",
+      "livro",
+      "capítulos",
+      "mercado editorial"
+    ],
+    "objective": "Estruturar um livro com promessa, voz e coerência",
+    "inputs": "ideia central, leitor, gênero, voz, extensão",
+    "output": "sumário comentado, arco narrativo e pauta de revisão",
+    "constraints": "Não inventar fontes nem copiar trechos protegidos",
+    "titulo": "Mercado Editorial / Livros com Voz",
+    "contexto": "Público-alvo: profissionais e clientes de Mercado Editorial.\nObjetivo: Estruturar um livro com promessa, voz e coerência.\nDados a confirmar: ideia central, leitor, gênero, voz, extensão.\nFormato: sumário comentado, arco narrativo e pauta de revisão.\nRestrições: Não inventar fontes nem copiar trechos protegidos.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "brinquedos",
+    "label": "🧸 Brinquedos / Aprender Brincando",
+    "skill": "educacao-didatica",
+    "keywords": [
+      "brinquedo",
+      "aprender brincando",
+      "brinquedos"
+    ],
+    "objective": "Inventar uma brincadeira adequada à faixa etária",
+    "inputs": "idade, habilidades, materiais, supervisão, custo",
+    "output": "conceito, dinâmica e matriz de riscos físicos",
+    "constraints": "Não propor peças pequenas para crianças pequenas; exigir avaliação de segurança",
+    "titulo": "Brinquedos / Aprender Brincando",
+    "contexto": "Público-alvo: profissionais e clientes de Brinquedos.\nObjetivo: Inventar uma brincadeira adequada à faixa etária.\nDados a confirmar: idade, habilidades, materiais, supervisão, custo.\nFormato: conceito, dinâmica e matriz de riscos físicos.\nRestrições: Não propor peças pequenas para crianças pequenas; exigir avaliação de segurança.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "idosos",
+    "label": "👵 Serviços para Idosos / Autonomia e Conexão",
+    "skill": "estrategia-negocios",
+    "keywords": [
+      "idosos",
+      "pessoa idosa",
+      "terceira idade",
+      "serviços para idosos"
+    ],
+    "objective": "Facilitar rotina preservando autonomia e convivência",
+    "inputs": "mobilidade, preferências, acessibilidade, apoio autorizado",
+    "output": "jornada acessível e protocolo de consentimento",
+    "constraints": "Não infantilizar; exigir revisão profissional e não inventar diagnóstico",
+    "titulo": "Serviços para Idosos / Autonomia e Conexão",
+    "contexto": "Público-alvo: profissionais e clientes de Serviços para Idosos.\nObjetivo: Facilitar rotina preservando autonomia e convivência.\nDados a confirmar: mobilidade, preferências, acessibilidade, apoio autorizado.\nFormato: jornada acessível e protocolo de consentimento.\nRestrições: Não infantilizar; exigir revisão profissional e não inventar diagnóstico.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "academias",
+    "label": "🏋️ Academias / Comunidade em Movimento",
+    "skill": "estrategia-negocios",
+    "keywords": [
+      "academia",
+      "musculação",
+      "academias"
+    ],
+    "objective": "Fortalecer frequência com acolhimento e metas realistas",
+    "inputs": "perfil aluno, horários, barreiras, equipe, infraestrutura",
+    "output": "jornada de adesão, acompanhamento e indicadores",
+    "constraints": "Exigir revisão por profissional habilitado; não prescrever treino clínico nem inventar diagnósticos",
+    "titulo": "Academias / Comunidade em Movimento",
+    "contexto": "Público-alvo: profissionais e clientes de Academias.\nObjetivo: Fortalecer frequência com acolhimento e metas realistas.\nDados a confirmar: perfil aluno, horários, barreiras, equipe, infraestrutura.\nFormato: jornada de adesão, acompanhamento e indicadores.\nRestrições: Exigir revisão por profissional habilitado; não prescrever treino clínico nem inventar diagnósticos.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "esportes",
+    "label": "🚴 Esportes / Torneios de Comunidade",
+    "skill": "estrategia-negocios",
+    "keywords": [
+      "torneio",
+      "competição amadora",
+      "esportes"
+    ],
+    "objective": "Organizar competição com categorias equilibradas",
+    "inputs": "modalidade, participantes, local, calendário, recursos",
+    "output": "regulamento, tabela de jogos e operação do evento",
+    "constraints": "Não omitir primeiros socorros e critérios de desempate",
+    "titulo": "Esportes / Torneios de Comunidade",
+    "contexto": "Público-alvo: profissionais e clientes de Esportes.\nObjetivo: Organizar competição com categorias equilibradas.\nDados a confirmar: modalidade, participantes, local, calendário, recursos.\nFormato: regulamento, tabela de jogos e operação do evento.\nRestrições: Não omitir primeiros socorros e critérios de desempate.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "higienizacao",
+    "label": "🧹 Higienização / Orçamento sem Atrito",
+    "skill": "agentes-automacao",
+    "keywords": [
+      "higienização",
+      "higienizar",
+      "limpeza de cortinas"
+    ],
+    "objective": "Transformar fotos, largura e material em estimativa e validar área atendida",
+    "inputs": "largura, material, quantidade, endereço, área de atendimento",
+    "output": "fluxo de orçamento com memória de cálculo e mensagem fora de área",
+    "constraints": "Para cortinas cobrar por largura conforme tabela informada; não inventar preços nem distância",
+    "titulo": "Higienização / Orçamento sem Atrito",
+    "contexto": "Público-alvo: profissionais e clientes de Higienização.\nObjetivo: Transformar fotos, largura e material em estimativa e validar área atendida.\nDados a confirmar: largura, material, quantidade, endereço, área de atendimento.\nFormato: fluxo de orçamento com memória de cálculo e mensagem fora de área.\nRestrições: Para cortinas cobrar por largura conforme tabela informada; não inventar preços nem distância.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "marcenaria",
+    "label": "🪵 Marcenaria / Móveis com Propósito",
+    "skill": "criativo-visual",
+    "keywords": [
+      "marcenaria",
+      "móvel sob medida",
+      "móveis planejados"
+    ],
+    "objective": "Converter necessidades em móvel funcional e executável",
+    "inputs": "medidas, uso, ergonomia, acabamento, ferragens",
+    "output": "memorial de móvel, lista de ferragens e etapas de aprovação",
+    "constraints": "Não liberar corte sem conferência de medidas",
+    "titulo": "Marcenaria / Móveis com Propósito",
+    "contexto": "Público-alvo: profissionais e clientes de Marcenaria.\nObjetivo: Converter necessidades em móvel funcional e executável.\nDados a confirmar: medidas, uso, ergonomia, acabamento, ferragens.\nFormato: memorial de móvel, lista de ferragens e etapas de aprovação.\nRestrições: Não liberar corte sem conferência de medidas.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "paisagismo",
+    "label": "🌿 Paisagismo / Jardins com Identidade",
+    "skill": "criativo-visual",
+    "keywords": [
+      "paisagismo",
+      "jardim",
+      "jardins"
+    ],
+    "objective": "Conciliar clima, insolação, manutenção e uso do espaço",
+    "inputs": "local, insolação, solo, água, animais, manutenção",
+    "output": "zonas de plantio e plano sazonal",
+    "constraints": "Não indicar espécie invasora ou tóxica sem checagem local",
+    "titulo": "Paisagismo / Jardins com Identidade",
+    "contexto": "Público-alvo: profissionais e clientes de Paisagismo.\nObjetivo: Conciliar clima, insolação, manutenção e uso do espaço.\nDados a confirmar: local, insolação, solo, água, animais, manutenção.\nFormato: zonas de plantio e plano sazonal.\nRestrições: Não indicar espécie invasora ou tóxica sem checagem local.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "joalheria",
+    "label": "💎 Joalheria / Peças que Guardam Histórias",
+    "skill": "criativo-visual",
+    "keywords": [
+      "joalheria",
+      "joias",
+      "joalheiro"
+    ],
+    "objective": "Criar coleção inspirada em memórias e vínculos",
+    "inputs": "histórias, metal, pedras, orçamento, técnicas",
+    "output": "conceito de peças e opções de personalização",
+    "constraints": "Não afirmar pureza ou procedência sem comprovação",
+    "titulo": "Joalheria / Peças que Guardam Histórias",
+    "contexto": "Público-alvo: profissionais e clientes de Joalheria.\nObjetivo: Criar coleção inspirada em memórias e vínculos.\nDados a confirmar: histórias, metal, pedras, orçamento, técnicas.\nFormato: conceito de peças e opções de personalização.\nRestrições: Não afirmar pureza ou procedência sem comprovação.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "artesanato",
+    "label": "🏺 Artesanato / Tradição com Valor Percebido",
+    "skill": "copy-conteudo-seo",
+    "keywords": [
+      "artesanato",
+      "artesanal",
+      "artesão"
+    ],
+    "objective": "Valorizar autoria, origem e processo de produção",
+    "inputs": "técnica, materiais, história, capacidade, embalagem",
+    "output": "narrativa comercial, ficha de peça e experiência de compra",
+    "constraints": "Não inventar origem cultural nem certificações",
+    "titulo": "Artesanato / Tradição com Valor Percebido",
+    "contexto": "Público-alvo: profissionais e clientes de Artesanato.\nObjetivo: Valorizar autoria, origem e processo de produção.\nDados a confirmar: técnica, materiais, história, capacidade, embalagem.\nFormato: narrativa comercial, ficha de peça e experiência de compra.\nRestrições: Não inventar origem cultural nem certificações.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "cafeteria",
+    "label": "☕ Cafeterias / Rituais de Bairro",
+    "skill": "estrategia-negocios",
+    "keywords": [
+      "cafeteria",
+      "café de bairro",
+      "cafeterias"
+    ],
+    "objective": "Criar hábitos de retorno com bebidas e programação autorais",
+    "inputs": "bairro, público, equipamentos, ticket, horários",
+    "output": "conceito, cardápio de assinatura e programação",
+    "constraints": "Não presumir demanda sem experimento local",
+    "titulo": "Cafeterias / Rituais de Bairro",
+    "contexto": "Público-alvo: profissionais e clientes de Cafeterias.\nObjetivo: Criar hábitos de retorno com bebidas e programação autorais.\nDados a confirmar: bairro, público, equipamentos, ticket, horários.\nFormato: conceito, cardápio de assinatura e programação.\nRestrições: Não presumir demanda sem experimento local.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "panificacao",
+    "label": "🍞 Panificação / Produtos que Viram Hábito",
+    "skill": "estrategia-negocios",
+    "keywords": [
+      "panificação",
+      "padaria",
+      "pães"
+    ],
+    "objective": "Criar linha para momentos do dia com encomenda recorrente",
+    "inputs": "capacidade, fermentação, custos, conservação, canais",
+    "output": "mix de produtos e calendário de produção",
+    "constraints": "Não inventar validade; declarar alergênicos e validar conservação",
+    "titulo": "Panificação / Produtos que Viram Hábito",
+    "contexto": "Público-alvo: profissionais e clientes de Panificação.\nObjetivo: Criar linha para momentos do dia com encomenda recorrente.\nDados a confirmar: capacidade, fermentação, custos, conservação, canais.\nFormato: mix de produtos e calendário de produção.\nRestrições: Não inventar validade; declarar alergênicos e validar conservação.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "industria",
+    "label": "🏭 Indústria / Produção com Menos Desperdício",
+    "skill": "dados-analise",
+    "keywords": [
+      "indústria",
+      "industrial",
+      "fluxo produtivo"
+    ],
+    "objective": "Identificar gargalos e melhorias graduais verificáveis",
+    "inputs": "tempos de ciclo, perdas, demanda, capacidade, paradas",
+    "output": "mapa de fluxo e experimentos com indicadores",
+    "constraints": "Não alterar proteção de máquinas; diferenciar medição e estimativa",
+    "titulo": "Indústria / Produção com Menos Desperdício",
+    "contexto": "Público-alvo: profissionais e clientes de Indústria.\nObjetivo: Identificar gargalos e melhorias graduais verificáveis.\nDados a confirmar: tempos de ciclo, perdas, demanda, capacidade, paradas.\nFormato: mapa de fluxo e experimentos com indicadores.\nRestrições: Não alterar proteção de máquinas; diferenciar medição e estimativa.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "rh",
+    "label": "👥 Recursos Humanos / Integração que Funciona",
+    "skill": "estrategia-negocios",
+    "keywords": [
+      "recursos humanos",
+      "onboarding",
+      "integração de funcionários"
+    ],
+    "objective": "Integrar pessoas com expectativas claras e apoio da liderança",
+    "inputs": "cargo, responsabilidades, equipe, ferramentas, metas",
+    "output": "jornada 7/30/60/90 dias e avaliações objetivas",
+    "constraints": "Não usar critérios discriminatórios nem expor dados pessoais",
+    "titulo": "Recursos Humanos / Integração que Funciona",
+    "contexto": "Público-alvo: profissionais e clientes de Recursos Humanos.\nObjetivo: Integrar pessoas com expectativas claras e apoio da liderança.\nDados a confirmar: cargo, responsabilidades, equipe, ferramentas, metas.\nFormato: jornada 7/30/60/90 dias e avaliações objetivas.\nRestrições: Não usar critérios discriminatórios nem expor dados pessoais.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "juridico",
+    "label": "⚖️ Serviços Jurídicos / Atendimento Compreensível",
+    "skill": "agentes-automacao",
+    "keywords": [
+      "jurídico",
+      "advocacia",
+      "advogado",
+      "serviços jurídicos"
+    ],
+    "objective": "Organizar coleta inicial e encaminhar para análise do advogado",
+    "inputs": "área jurídica, fatos, documentos, datas, urgência",
+    "output": "roteiro de triagem e lista de documentos",
+    "constraints": "Exigir revisão por profissional habilitado; não emitir parecer definitivo nem inventar leis",
+    "titulo": "Serviços Jurídicos / Atendimento Compreensível",
+    "contexto": "Público-alvo: profissionais e clientes de Serviços Jurídicos.\nObjetivo: Organizar coleta inicial e encaminhar para análise do advogado.\nDados a confirmar: área jurídica, fatos, documentos, datas, urgência.\nFormato: roteiro de triagem e lista de documentos.\nRestrições: Exigir revisão por profissional habilitado; não emitir parecer definitivo nem inventar leis.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "contabilidade",
+    "label": "🧾 Contabilidade / Números que Explicam o Negócio",
+    "skill": "dados-analise",
+    "keywords": [
+      "contabilidade",
+      "contábil",
+      "contabil"
+    ],
+    "objective": "Traduzir indicadores contábeis em perguntas para decisão",
+    "inputs": "período, demonstrativos, regime, receitas, custos",
+    "output": "relatório com tendências, fórmulas e pendências",
+    "constraints": "Exigir revisão por profissional habilitado; não inventar legislação nem garantir resultado fiscal",
+    "titulo": "Contabilidade / Números que Explicam o Negócio",
+    "contexto": "Público-alvo: profissionais e clientes de Contabilidade.\nObjetivo: Traduzir indicadores contábeis em perguntas para decisão.\nDados a confirmar: período, demonstrativos, regime, receitas, custos.\nFormato: relatório com tendências, fórmulas e pendências.\nRestrições: Exigir revisão por profissional habilitado; não inventar legislação nem garantir resultado fiscal.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "social",
+    "label": "🤝 Organizações Sociais / Impacto Demonstrável",
+    "skill": "estrategia-negocios",
+    "keywords": [
+      "organização social",
+      "ong",
+      "doações",
+      "organizações sociais"
+    ],
+    "objective": "Mobilizar recursos com prestação de contas verificável",
+    "inputs": "causa, beneficiários, meta, recursos, evidências",
+    "output": "campanha, destino dos recursos e indicadores de impacto",
+    "constraints": "Não expor beneficiários nem inventar histórias de sofrimento",
+    "titulo": "Organizações Sociais / Impacto Demonstrável",
+    "contexto": "Público-alvo: profissionais e clientes de Organizações Sociais.\nObjetivo: Mobilizar recursos com prestação de contas verificável.\nDados a confirmar: causa, beneficiários, meta, recursos, evidências.\nFormato: campanha, destino dos recursos e indicadores de impacto.\nRestrições: Não expor beneficiários nem inventar histórias de sofrimento.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "pesquisa",
+    "label": "🔬 Pesquisa / Ideias que Viram Experimentos",
+    "skill": "dados-analise",
+    "keywords": [
+      "pesquisa científica",
+      "hipótese",
+      "experimento científico",
+      "pesquisa"
+    ],
+    "objective": "Converter pergunta em hipótese refutável e método",
+    "inputs": "pergunta, população, variáveis, método, limitações",
+    "output": "protocolo com controles, análise e critérios de refutação",
+    "constraints": "Não inventar referências ou resultados; explicitar limites causais",
+    "titulo": "Pesquisa / Ideias que Viram Experimentos",
+    "contexto": "Público-alvo: profissionais e clientes de Pesquisa.\nObjetivo: Converter pergunta em hipótese refutável e método.\nDados a confirmar: pergunta, população, variáveis, método, limitações.\nFormato: protocolo com controles, análise e critérios de refutação.\nRestrições: Não inventar referências ou resultados; explicitar limites causais.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  },
+  {
+    "id": "museus",
+    "label": "🏛️ Museus e Cultura / Patrimônio Vivo",
+    "skill": "educacao-didatica",
+    "keywords": [
+      "museu",
+      "patrimônio cultural",
+      "acervo",
+      "museus e cultura"
+    ],
+    "objective": "Conectar acervo e histórias locais em percursos acessíveis",
+    "inputs": "acervo, comunidade, público, espaço, acessibilidade",
+    "output": "percurso curatorial, mediação e oficinas",
+    "constraints": "Não inventar proveniência; respeitar autoria e comunidades de origem",
+    "titulo": "Museus e Cultura / Patrimônio Vivo",
+    "contexto": "Público-alvo: profissionais e clientes de Museus e Cultura.\nObjetivo: Conectar acervo e histórias locais em percursos acessíveis.\nDados a confirmar: acervo, comunidade, público, espaço, acessibilidade.\nFormato: percurso curatorial, mediação e oficinas.\nRestrições: Não inventar proveniência; respeitar autoria e comunidades de origem.\nDeclare premissas conservadoras para dados ausentes e exponha variáveis ajustáveis; separe fatos, hipóteses e inferências.",
+    "tom": "consultivo, específico e orientado à aplicação",
+    "profile": "universal"
+  }
+]

@@ -1,0 +1,22 @@
+# ============================================================================
+# crypto_audit.gbnf — Gramática GBNF estrita para auditoria de segurança no llama.cpp
+# Uso: llama-server /v1/chat/completions com campo "grammar" ou CLI --grammar-file
+# ============================================================================
+
+root        ::= ws "{" ws "\"verdict\":" ws verdict "," ws "\"risk_level\":" ws risk "," ws "\"approved\":" ws boolean "," ws "\"crypto_compliance\":" ws compliance "," ws "\"findings\":" ws findings "," ws "\"next_action\":" ws string ws "}" ws
+
+verdict     ::= "\"PASS\"" | "\"WARN\"" | "\"BLOCK\""
+risk        ::= "\"LOW\"" | "\"MEDIUM\"" | "\"HIGH\"" | "\"CRITICAL\""
+boolean     ::= "true" | "false"
+
+compliance  ::= "{" ws "\"aead_enforced\":" ws boolean "," ws "\"kdf_argon2id\":" ws boolean "," ws "\"zero_hardcoded_secrets\":" ws boolean "," ws "\"parameterized_sql\":" ws boolean "," ws "\"rls_verified\":" ws boolean ws "}"
+
+findings    ::= "[" ws "]" | "[" ws finding (ws "," ws finding)* ws "]"
+finding     ::= "{" ws "\"severity\":" ws risk "," ws "\"cwe\":" ws cwe "," ws "\"file\":" ws string "," ws "\"issue\":" ws string "," ws "\"remediation\":" ws string ws "}"
+
+cwe         ::= "\"CWE-" [0-9]+ "\""
+
+string      ::= "\"" char* "\""
+char        ::= [^"\\\x00-\x1F] | "\\" (["\\/bfnrt] | "u" hex hex hex hex)
+hex         ::= [0-9a-fA-F]
+ws          ::= [ \t\n\r]*

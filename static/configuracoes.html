@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SGP-X — Configurações &amp; Regras</title>
+  <link rel="stylesheet" href="/static/app.css?v=3">
+</head>
+<body data-page="settings">
+  <div class="saas-layout">
+    <aside class="sidebar">
+      <div>
+        <a class="side-brand" href="/dashboard">
+          <div class="mark">SX</div>
+          <div><strong>SGP-X</strong><span>Prompt Architect SaaS</span></div>
+        </a>
+        <nav class="side-nav">
+          <a href="/dashboard">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+            <span>Dashboard</span>
+          </a>
+          <a href="/">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            <span>Novo Prompt</span>
+          </a>
+          <a href="/historico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
+            <span>Histórico</span>
+          </a>
+          <a class="active" href="/configuracoes">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            <span>Configurações</span>
+          </a>
+        </nav>
+      </div>
+      <div class="side-footer" id="side-llama-status">
+        <span class="live-dot"></span>Verificando Llama.cpp…
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <h1 class="topbar-title">Configurações</h1>
+        <form class="topbar-search" id="global-search-form">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="global-search" placeholder="Buscar projetos ou prompts no histórico…">
+        </form>
+        <div class="topbar-actions">
+          <a class="primary" href="/">+ Novo Prompt</a>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="hero">
+          <h1>Motor Llama.cpp Padrão &amp; Governança de Regras</h1>
+          <p>Opere 100% local com <code>llama-server</code> (portas <code>8081</code>, <code>8085</code>, <code>8090</code> ou <code>8080</code>) sem custo de API. Defina aqui também suas regras globais permanentes.</p>
+        </section>
+
+        <form id="settings" class="panel">
+          <div id="settings-msg" class="banner" hidden></div>
+
+          <h2 class="sec-title">1. Motor Padrão &amp; Llama.cpp Local</h2>
+          <label for="default_provider">Provedor padrão ao abrir o gerador</label>
+          <select id="default_provider" name="default_provider">
+            <option value="llama">Llama.cpp — Local Gratuito (Recomendado)</option>
+            <option value="gemini">Gemini — API externa opcional</option>
+            <option value="deepseek">DeepSeek — API externa opcional</option>
+          </select>
+
+          <div class="grid-2">
+            <div>
+              <label for="llama_base_url">URL do Llama.cpp</label>
+              <input id="llama_base_url" placeholder="http://127.0.0.1:8081/v1">
+            </div>
+            <div>
+              <label for="llama_model">Modelo Preferido no Llama.cpp</label>
+              <input id="llama_model" placeholder="vazio = selecionar melhor modelo 7B–24B automaticamente">
+            </div>
+          </div>
+
+          <h2 class="sec-title" style="margin-top:24px">2. Motor de 12 Regras &amp; Qualidade</h2>
+          <label class="row" style="text-transform:none; color:var(--ink); margin-top:10px; font-size:14px">
+            <input id="strict_rules" type="checkbox" style="width:auto" checked>
+            <span><strong>Modo Estrito de 12 Regras + Auto-Cura Cirúrgica</strong> (repara automaticamente segmentos abaixo de 7.6 ou com violação estrutural)</span>
+          </label>
+
+          <label for="custom_rules">Regras Globais Permanentes (aplicadas em todas as gerações)</label>
+          <textarea id="custom_rules" style="min-height:110px" maxlength="4000" placeholder="Ex.: Sempre usar português brasileiro natural sem clichês traduzidos. Exigir exemplos práticos com números realistas. Nunca aceitar respostas genéricas."></textarea>
+          <p class="hint">Essas diretrizes entram automaticamente em todas as Skills durante a geração, auditoria e refinamento.</p>
+
+          <details class="helper-box" style="margin-top:20px">
+            <summary>☁️ Chaves de API Externas Opcionais (Gemini &amp; DeepSeek)</summary>
+            <p class="hint">Opcional — deixe em branco para rodar exclusivamente no Llama.cpp gratuito.</p>
+            <label for="gemini_api_key">Chave Gemini</label>
+            <input id="gemini_api_key" type="password" autocomplete="off" placeholder="Deixe em branco para manter">
+            <p id="gemini-hint" class="hint"></p>
+            <label class="row" style="text-transform:none"><input id="clear_gemini" type="checkbox" style="width:auto"> Remover chave do Gemini</label>
+
+            <label for="deepseek_api_key">Chave DeepSeek</label>
+            <input id="deepseek_api_key" type="password" autocomplete="off" placeholder="Deixe em branco para manter">
+            <p id="deepseek-hint" class="hint"></p>
+            <label class="row" style="text-transform:none"><input id="clear_deepseek" type="checkbox" style="width:auto"> Remover chave do DeepSeek</label>
+          </details>
+
+          <div class="actions">
+            <div class="row">
+              <button class="ghost" type="button" data-test="llama">Testar Llama.cpp</button>
+              <button class="ghost" type="button" data-test="gemini">Testar Gemini</button>
+              <button class="ghost" type="button" data-test="deepseek">Testar DeepSeek</button>
+            </div>
+            <button class="primary" type="submit">Salvar Configurações</button>
+          </div>
+        </form>
+      </main>
+    </div>
+  </div>
+  <div id="toast" class="toast" hidden></div>
+  <script src="/static/app.js?v=3"></script>
+</body>
+</html>

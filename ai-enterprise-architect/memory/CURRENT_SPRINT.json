@@ -1,0 +1,28 @@
+{
+  "sprint_id": "SPRINT-001",
+  "project_name": "AI Enterprise Workspace",
+  "updated_at": "2026-12-16T11:38:00-03:00",
+  "status": "ready",
+  "active_task": {
+    "id": "TASK-001",
+    "title": "Inicializar fundação multi-tenant segura no workspace/",
+    "assigned_skills": [
+      "00-core-orchestrator",
+      "01-software-architecture",
+      "02-military-crypto-sec"
+    ],
+    "acceptance_criteria": [
+      "Nenhuma credencial ou chave hardcoded detectada por scripts/validate_security.py",
+      "Contratos de domínio desacoplados da camada HTTP e banco",
+      " Políticas RLS validadas contra memory/SCHEMA_SNAPSHOT.sql"
+    ]
+  },
+  "locked_files": [],
+  "completed_tasks": [],
+  "security_gate": {
+    "last_run": null,
+    "verdict": "PENDING",
+    "critical_findings": 0
+  },
+  "next_step": "Definir o escopo do primeiro módulo em workspace/ e gerar plano validado por schemas/task_plan.schema.json."
+}

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SGP-X — Dashboard &amp; Analytics em Tempo Real</title>
+  <link rel="stylesheet" href="/static/app.css?v=3">
+</head>
+<body data-page="dashboard">
+  <div class="saas-layout">
+    <aside class="sidebar">
+      <div>
+        <a class="side-brand" href="/dashboard">
+          <div class="mark">SX</div>
+          <div><strong>SGP-X</strong><span>Prompt Architect SaaS</span></div>
+        </a>
+        <nav class="side-nav">
+          <a class="active" href="/dashboard">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+            <span>Dashboard</span>
+          </a>
+          <a href="/">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            <span>Novo Prompt</span>
+          </a>
+          <a href="/historico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
+            <span>Histórico</span>
+          </a>
+          <a href="/configuracoes">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            <span>Configurações</span>
+          </a>
+        </nav>
+      </div>
+      <div class="side-footer" id="side-llama-status">
+        <span class="live-dot"></span>Verificando Llama.cpp…
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <h1 class="topbar-title">Dashboard</h1>
+        <form class="topbar-search" id="global-search-form">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="global-search" placeholder="Buscar projetos ou prompts no histórico…">
+        </form>
+        <div class="topbar-actions">
+          <span class="live-badge" id="top-live-badge"><span class="live-dot pulse"></span>Tempo Real · 2s</span>
+          <a class="primary" href="/">+ Novo Prompt</a>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="subbar">
+          <div class="subbar-title">
+            <h2>Acompanhamento de Prompts, IAs &amp; Tokens</h2>
+            <span class="pill ok" id="dash-last-sync">Sincronizando…</span>
+          </div>
+          <div class="row">
+            <a class="ghost tiny" href="/historico">Ver Histórico Completo</a>
+            <a class="ghost tiny" href="/configuracoes">Ajustar Regras &amp; Modelos</a>
+          </div>
+        </div>
+
+        <!-- LINHA 1: KPIs Agrupados (Idêntico ao Anexo 2) -->
+        <section class="kpi-strip">
+          <div class="kpi-group">
+            <div class="kpi-cell">
+              <div class="kpi-label">Prompts / Projetos</div>
+              <div class="kpi-val" id="kpi-total-gen">0</div>
+              <div class="kpi-sub" id="kpi-segments-sub">0 segmentos gerados</div>
+            </div>
+            <div class="kpi-cell">
+              <div class="kpi-label">Qualidade Média</div>
+              <div class="kpi-val" id="kpi-avg-score">0.0</div>
+              <div class="kpi-sub" id="kpi-approval-sub">100% aprovados (&ge; 7.0)</div>
+            </div>
+          </div>
+
+          <div class="kpi-group">
+            <div class="kpi-cell">
+              <div class="kpi-label">Tokens Processados</div>
+              <div class="kpi-val" id="kpi-total-tokens">0</div>
+              <div class="kpi-sub" id="kpi-tokens-split">0 entrada · 0 saída</div>
+            </div>
+            <div class="kpi-cell">
+              <div class="kpi-label">IA Mais Utilizada</div>
+              <div class="kpi-val" id="kpi-top-ai" style="font-size:21px">Llama.cpp</div>
+              <div class="kpi-sub" id="kpi-local-pct">100% local gratuito</div>
+            </div>
+            <div class="kpi-cell">
+              <div class="kpi-label">Refinamentos</div>
+              <div class="kpi-val" id="kpi-refinements">0</div>
+              <div class="kpi-sub" id="kpi-active-jobs">0 ativos agora</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- LINHA 2: 3 Charts Fixos Interativos (Curva Evolutiva, Barras de Tokens, Barras Comparativas) -->
+        <section class="charts-grid-3">
+          <article class="chart-card">
+            <div class="chart-head">
+              <h3>Evolução de Criação &amp; Qualidade</h3>
+              <select id="trend-mode" class="mini-select">
+                <option value="daily">Últimos 7 dias</option>
+                <option value="recent">Últimas 10 notas</option>
+              </select>
+            </div>
+            <div id="chart-trend"></div>
+          </article>
+
+          <article class="chart-card">
+            <div class="chart-head">
+              <h3>Consumo de Tokens (IA)</h3>
+              <select id="tokens-mode" class="mini-select">
+                <option value="recent">Por Projeto</option>
+                <option value="daily">Por Dia (7d)</option>
+              </select>
+            </div>
+            <div id="chart-tokens"></div>
+          </article>
+
+          <article class="chart-card">
+            <div class="chart-head">
+              <h3>Ranking Comparativo</h3>
+              <select id="comp-mode" class="mini-select">
+                <option value="models">Modelos de IA</option>
+                <option value="skills">Skills de Regras</option>
+              </select>
+            </div>
+            <div id="chart-comparative" class="comp-list"></div>
+          </article>
+        </section>
+
+        <!-- LINHA 3: 2 Donuts Fixos + 1 Gráfico de Telemetria em Tempo Real -->
+        <section class="charts-grid-3">
+          <article class="chart-card">
+            <div class="chart-head">
+              <h3>Qual IA Está Sendo Mais Usada</h3>
+              <span class="pill" id="donut-ai-total">0 usos</span>
+            </div>
+            <div id="chart-donut-ai" class="donut-wrap"></div>
+          </article>
+
+          <article class="chart-card">
+            <div class="chart-head">
+              <h3>Auditoria &amp; Status de Entregas</h3>
+              <span class="pill ok">12 Regras</span>
+            </div>
+            <div id="chart-donut-quality" class="donut-wrap"></div>
+          </article>
+
+          <article class="chart-card">
+            <div class="chart-head">
+              <h3>Monitor em Tempo Real (Llama.cpp)</h3>
+              <span class="pill ok" id="rt-status-pill">Online</span>
+            </div>
+            <div id="chart-realtime"></div>
+            <p class="hint" id="rt-caption" style="margin:6px 0 0">Acompanhando slots e decodificação de tokens a cada 2s.</p>
+          </article>
+        </section>
+
+        <!-- LINHA 4: Tabela de Atividade Recente & Jobs Ativos -->
+        <section class="panel">
+          <div class="chart-head">
+            <h3>Últimas Gerações &amp; Execuções em Tempo Real</h3>
+            <a class="tiny ghost" href="/">Criar Novo Projeto</a>
+          </div>
+          <div class="table-wrap">
+            <table class="saas-table">
+              <thead>
+                <tr>
+                  <th>Projeto</th>
+                  <th>Provedor / Modelo</th>
+                  <th>Skill</th>
+                  <th>Tokens</th>
+                  <th>Nota</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="dash-recent-tbody">
+                <tr><td colspan="6" class="meta">Carregando dados…</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <div id="toast" class="toast" hidden></div>
+  <script src="/static/app.js?v=3"></script>
+</body>
+</html>

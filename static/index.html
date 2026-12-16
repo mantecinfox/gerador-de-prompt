@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SGP-X — Novo Prompt de Alta Qualidade</title>
+  <link rel="stylesheet" href="/static/app.css?v=4">
+</head>
+<body data-page="new">
+  <div class="saas-layout">
+    <aside class="sidebar">
+      <div>
+        <a class="side-brand" href="/dashboard">
+          <div class="mark">SX</div>
+          <div><strong>SGP-X</strong><span>Prompt Architect SaaS</span></div>
+        </a>
+        <nav class="side-nav">
+          <a href="/dashboard">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+            <span>Dashboard</span>
+          </a>
+          <a class="active" href="/">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            <span>Novo Prompt</span>
+          </a>
+          <a href="/historico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
+            <span>Histórico</span>
+          </a>
+          <a href="/configuracoes">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            <span>Configurações</span>
+          </a>
+        </nav>
+      </div>
+      <div class="side-footer" id="side-llama-status">
+        <span class="live-dot"></span>Verificando Llama.cpp…
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <h1 class="topbar-title">Novo Prompt</h1>
+        <form class="topbar-search" id="global-search-form">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="global-search" placeholder="Buscar projetos ou prompts no histórico…">
+        </form>
+        <div class="topbar-actions">
+          <span class="live-badge" id="top-live-badge"><span class="live-dot pulse"></span>Motor Local Ativo</span>
+          <a class="ghost tiny" href="/dashboard">📊 Abrir Gráficos &amp; Dashboard</a>
+        </div>
+      </header>
+
+      <main class="content">
+        <!-- FAIXA FIXA DE TELEMETRIA E MINI-CHART EM TEMPO REAL -->
+        <section class="fixed-telemetry" aria-label="Resumo em tempo real">
+          <div class="ft-metric">
+            <strong id="ft-prompts">0</strong>
+            <span>Prompts gerados</span>
+          </div>
+          <div class="ft-metric">
+            <strong id="ft-score">0.0/10</strong>
+            <span>Nota média SGP-X</span>
+          </div>
+          <div class="ft-metric">
+            <strong id="ft-tokens">0</strong>
+            <span>Tokens totais</span>
+          </div>
+          <div class="ft-metric">
+            <strong id="ft-top-ai">Llama.cpp</strong>
+            <span id="ft-top-ai-sub">IA mais usada</span>
+          </div>
+          <div>
+            <div class="row" style="justify-content:space-between; margin-bottom:4px">
+              <span class="meta" id="ft-rt-label" style="font-size:11.5px; font-weight:600">Tempo real (2s)</span>
+              <a href="/dashboard" style="font-size:11.5px; color:var(--blue); font-weight:700">Ver todos os gráficos →</a>
+            </div>
+            <div id="ft-sparkline"></div>
+          </div>
+        </section>
+
+        <section class="hero">
+          <h1>Da ideia simples ao pacote de prompts de nível sênior.</h1>
+          <p>Escolha um exemplo rápido ou escreva com suas palavras. O motor de <strong>12 Skills &amp; 12 Regras Determinísticas</strong> estrutura, audita e auto-corrige cada bloco localmente no <strong>Llama.cpp</strong> sem custo de API.</p>
+        </section>
+
+        <form id="form" class="panel">
+          <div id="form-error" class="banner bad" hidden></div>
+
+          <div class="templates-bar">
+            <span style="font-size:12.5px; font-weight:700; color:var(--ink-soft)">Exemplos rápidos:</span>
+            <button type="button" class="chip" data-tpl="enterprise">🏛️ SaaS Enterprise / Zero-Trust</button>
+            <button type="button" class="chip" data-tpl="codigo">💻 Sistema / Código</button>
+            <button type="button" class="chip" data-tpl="copy">✍️ Página de Vendas</button>
+            <button type="button" class="chip" data-tpl="curso">🎓 Curso para Iniciantes</button>
+            <button type="button" class="chip" data-tpl="agente">🤖 Agente / Bot</button>
+            <button type="button" class="chip" data-tpl="negocio">🧭 Plano de Negócio</button>
+            <div class="quick-sector-picker">
+              <label for="sector-template">Mais 40 exemplos rápidos</label>
+              <input id="sector-search" type="search" placeholder="Buscar por segmento ou objetivo" aria-label="Buscar entre os 40 exemplos">
+              <select id="sector-template" aria-describedby="sector-description" disabled>
+                <option value="">Carregando os 40 exemplos...</option>
+              </select>
+              <p id="sector-description" class="hint" aria-live="polite">1. Escolha um exemplo na caixa. 2. Ajuste os campos preenchidos abaixo. 3. Clique em Gerar Prompts.</p>
+            </div>
+          </div>
+
+
+          <label for="titulo">Título do Projeto</label>
+          <input id="titulo" name="titulo" maxlength="200" required placeholder="Ex.: Sistema SaaS de agendamento para clínicas ou Lançamento do curso X">
+
+          <details class="helper-box" id="context-helper">
+            <summary>🧭 Precisa de ajuda para montar o contexto? Clique aqui para preencher passo a passo</summary>
+            <div class="helper-grid">
+              <div>
+                <label for="h-publico">1. Para quem é? (Público)</label>
+                <input id="h-publico" placeholder="Ex.: Pequenos lojistas iniciantes sem equipe técnica">
+              </div>
+              <div>
+                <label for="h-objetivo">2. Qual o resultado prático?</label>
+                <input id="h-objetivo" placeholder="Ex.: Converter visitantes em agendamentos pelo WhatsApp">
+              </div>
+              <div>
+                <label for="h-formato">3. Formato ou onde será aplicado</label>
+                <input id="h-formato" placeholder="Ex.: Landing page + sequência de 3 mensagens">
+              </div>
+              <div>
+                <label for="h-evitar">4. O que NÃO pode ter? (Restrições)</label>
+                <input id="h-evitar" placeholder="Ex.: Sem promessas exageradas nem termos em inglês">
+              </div>
+            </div>
+            <div class="row" style="margin-top:10px">
+              <button type="button" class="primary tiny" id="apply-helper">Inserir no campo de Contexto ↓</button>
+            </div>
+          </details>
+
+          <label for="contexto">Contexto da Ideia</label>
+          <textarea id="contexto" name="contexto" maxlength="8000" required placeholder="Conte o que você quer alcançar, para quem é, onde vai usar e o que quer evitar. O que faltar vira variável editável automaticamente."></textarea>
+
+          <div id="coach-box" class="coach-box">
+            <div class="row" style="justify-content:space-between">
+              <strong id="coach-skill" style="font-size:13.5px; color:var(--ink)">Skill ativa: aguardando sua ideia…</strong>
+              <span id="coach-pct" class="score" style="font-size:13.5px">Clareza da entrada: 0%</span>
+            </div>
+            <div class="meter"><div id="coach-bar" class="meter-fill" style="width:0%"></div></div>
+            <div id="coach-pillars" class="pillars"></div>
+            <p class="hint" style="margin:6px 0 0">Não precisa chegar a 100%: lacunas viram premissas conservadoras e variáveis <code>[EDITÁVEIS]</code> no prompt final.</p>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <label for="skill_id">Skill de Regras (Domínio)</label>
+              <select id="skill_id" name="skill_id">
+                <option value="auto">✨ Automático (detecta a melhor skill pelo tema)</option>
+              </select>
+              <p id="skill-detail" class="hint"></p>
+            </div>
+            <div>
+              <label for="target_profile">Modo de Execução na IA Alvo</label>
+              <select id="target_profile" name="target_profile"></select>
+              <p id="profile-detail" class="hint"></p>
+            </div>
+          </div>
+
+          <div class="grid">
+            <div>
+              <label for="provider">Provedor Gerador (LLM)</label>
+              <select id="provider" name="provider_id"></select>
+            </div>
+            <div>
+              <label for="idioma">Idioma dos Prompts</label>
+              <select id="idioma" name="idioma">
+                <option value="pt-BR">Português (pt-BR)</option>
+                <option value="en-US">English (en-US)</option>
+                <option value="es-ES">Español (es-ES)</option>
+              </select>
+            </div>
+            <div>
+              <label for="segmentos">Quantidade de Segmentos</label>
+              <select id="segmentos" name="segmentos_esperados">
+                <option value="">Automático (ideal)</option>
+                <option>1</option><option>2</option><option>3</option><option>4</option>
+                <option>5</option><option>6</option><option>7</option><option>8</option>
+              </select>
+            </div>
+          </div>
+
+          <label for="model">Modelo de IA Selecionado</label>
+          <div class="model-row">
+            <select id="model" name="model" required></select>
+            <button type="button" id="quick-test-btn" class="ghost">Testar modelo</button>
+          </div>
+          <p id="provider-detail" class="hint"></p>
+
+          <div class="grid-2">
+            <div>
+              <label for="tom">Tom de Voz (opcional)</label>
+              <input id="tom" name="tom" maxlength="80" placeholder="Ex.: direto, técnico e sem clichês">
+            </div>
+            <div>
+              <label for="custom_rules">Regras Extras deste Projeto (opcional)</label>
+              <input id="custom_rules" name="custom_rules" maxlength="2000" placeholder="Ex.: Exigir tabela comparativa; proibir termos vagos">
+            </div>
+          </div>
+
+          <div class="actions">
+            <span class="hint">Llama.cpp local gratuito por padrão · Gramática JSON Schema + Auto-Cura Cirúrgica.</span>
+            <button class="primary" type="submit">Gerar Prompts de Alta Qualidade</button>
+          </div>
+        </form>
+      </main>
+    </div>
+  </div>
+  <div id="toast" class="toast" hidden></div>
+  <script src="/static/app.js?v=5"></script>
+</body>
+</html>
